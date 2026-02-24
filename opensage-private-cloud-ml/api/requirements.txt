@@ -3,4 +3,6 @@ uvicorn[standard]==0.32.0
 gunicorn==23.0.0
 pydantic==2.9.2
 transformers==4.45.1
-torch==2.4.1 --index-url https://download.pytorch.or
+torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu
+prometheus-fastapi-instrumentator==7.0.0
+python-multipart==0.0.9
