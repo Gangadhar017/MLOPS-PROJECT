@@ -1,1 +1,1 @@
-# Full Architecture 
+# Full Architecture + Diagrams
