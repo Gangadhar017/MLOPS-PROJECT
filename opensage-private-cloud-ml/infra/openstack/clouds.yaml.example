@@ -3,4 +3,5 @@ clouds:
     auth:
       auth_url: http://127.0.0.1/identity
       username: admin
-   
+      password: secret123
+      project_name: admin
