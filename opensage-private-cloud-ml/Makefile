@@ -1,2 +1,2 @@
 .PHONY: all
-all: train test bu
+all: train test build push deploy
