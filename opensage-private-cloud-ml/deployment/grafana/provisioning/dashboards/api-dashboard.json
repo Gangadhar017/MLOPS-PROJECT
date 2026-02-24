@@ -1,1 +1,1 @@
-{"title":"OpenSage ML Dashboard","panels":[{"title":"Requests/sec","type":"timeseries","targets
+{"title":"OpenSage ML Dashboard","panels":[{"title":"Requests/sec","type":"timeseries","targets":[{"expr":"rate(http_requests_total[5m])"}]}]}
