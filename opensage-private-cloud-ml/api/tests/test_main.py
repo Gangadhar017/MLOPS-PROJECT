@@ -8,4 +8,6 @@ def test_health():
     assert response.status_code == 200
 
 def test_predict():
-    response = client.post("/p
+    response = client.post("/predict", json={"text": "This is awesome!"})
+    assert response.status_code == 200
+    assert "label" in response.json()
