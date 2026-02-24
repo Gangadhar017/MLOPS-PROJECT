@@ -1,0 +1,4 @@
+clouds:
+  devstack:
+    auth:
+      auth_url: ht
