@@ -19,4 +19,12 @@ async def health():
 
 @app.post("/predict", response_model=PredictionResponse)
 async def predict(request: PredictionRequest):
-    if not request.te
+    if not request.text or len(request.text.strip()) == 0:
+        raise HTTPException(status_code=400, detail="Text cannot be empty")
+    try:
+        result = predict_sentiment(request.text)
+        logging.info(f"Prediction: {result}")
+        return result
+    except Exception as e:
+        logging.error(f"Prediction error: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
