@@ -3,4 +3,7 @@ from pydantic import BaseModel
 class PredictionRequest(BaseModel):
     text: str
 
-class PredictionResponse(BaseMo
+class PredictionResponse(BaseModel):
+    text: str
+    label: str
+    confidence: float
