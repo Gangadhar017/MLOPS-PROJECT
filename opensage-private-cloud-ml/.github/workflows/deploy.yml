@@ -1,0 +1,7 @@
+name: Deploy to OpenStack
+on: { push: { branches: [main] } }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions
