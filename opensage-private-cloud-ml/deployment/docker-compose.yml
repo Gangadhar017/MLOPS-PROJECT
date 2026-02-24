@@ -20,4 +20,17 @@ services:
   grafana:
     image: grafana/grafana:11.3.0
     ports: ["3000:3000"]
-   
+    volumes: ["grafana_data:/var/lib/grafana", "./deployment/grafana/provisioning:/etc/grafana/provisioning"]
+    environment: [GF_SECURITY_ADMIN_PASSWORD=admin]
+    networks: [backend]
+  node-exporter:
+    image: prom/node-exporter:latest
+    ports: ["9100:9100"]
+    networks: [backend]
+volumes:
+  prom_data:
+  grafana_data:
+networks:
+  frontend:
+  backend:
+    internal: true
