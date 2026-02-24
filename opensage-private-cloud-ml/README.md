@@ -7,4 +7,9 @@
 - DistilBERT Sentiment FastAPI
 - Nginx + Let's Encrypt HTTPS
 - Prometheus + Grafana dashboards
-- GitHub Act
+- GitHub Actions CI/CD + SSH deploy
+- Fully documented (Viva + Report)
+
+**Live after deploy**: https://your-domain.com/predict
+
+See `docs/deployment-guide.md` for full steps.
