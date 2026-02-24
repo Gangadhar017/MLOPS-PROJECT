@@ -3,4 +3,6 @@ __pycache__/
 venv/
 env/
 models/
-ml
+ml-key.pem
+*.log
+*.pem
