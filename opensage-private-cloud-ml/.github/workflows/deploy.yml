@@ -9,4 +9,5 @@ jobs:
         with:
           host: ${{ secrets.VM_IP }}
           username: ubuntu
-     
+          key: ${{ secrets.SSH_KEY }}
+          script: cd /opt/opensage && git pull && docker compose -f deployment/docker-compose.yml up -d
