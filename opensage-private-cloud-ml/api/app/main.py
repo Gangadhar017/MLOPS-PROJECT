@@ -8,4 +8,15 @@ from app.config import settings
 
 app = FastAPI(title="OpenSage ML API", version="1.0.0")
 
-app.add_m
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+Instrumentator().instrument(app).expose(app)
+
+logging.basicConfig(level=logging.INFO)
+
+@app.get("/health")
+async def health():
+    return {"status": "healthy"}
+
+@app.post("/predict", response_model=PredictionResponse)
+async def predict(request: PredictionRequest):
+    if not request.te
