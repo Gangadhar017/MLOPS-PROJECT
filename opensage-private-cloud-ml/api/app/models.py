@@ -1,3 +1,6 @@
 from pydantic import BaseModel
 
-class PredictionRequest(B
+class PredictionRequest(BaseModel):
+    text: str
+
+class PredictionResponse(BaseMo
