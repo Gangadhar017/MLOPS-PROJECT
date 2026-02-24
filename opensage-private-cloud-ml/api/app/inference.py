@@ -11,4 +11,10 @@ def get_model():
         if os.path.exists(model_path):
             _model = pipeline("sentiment-analysis", model=model_path)
         else:
-            _model = pipeline("sentiment-analysis", model=settings.
+            _model = pipeline("sentiment-analysis", model=settings.MODEL_NAME)
+    return _model
+
+def predict_sentiment(text: str):
+    model = get_model()
+    result = model(text)[0]
+    return {"text": text, "label": result["label"], "confidence": float(result["score"])}
