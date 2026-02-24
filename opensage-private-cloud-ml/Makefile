@@ -1,2 +1,2 @@
 .PHONY: all
-all
+all: train test bu
